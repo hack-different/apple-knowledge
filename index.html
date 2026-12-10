@@ -4,7 +4,7 @@
     <meta charset='utf-8'>
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="/assets/css/style.css?v=7e30ba57ac24c6da9e123a3b2732b5d9810d4114">
+    <link rel="stylesheet" href="/assets/css/style.css?v=49d4b8c6cdb70a64306b80f009e6edd6f7ab8cd1">
     <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
 
 <!-- Setup theme-color -->
@@ -170,6 +170,43 @@ following locations:</p>
   <li><a href="https://www.newosxbook.com/tools/jtool.html">jtool2</a></li>
   <li><a href="https://frida.re">frida</a></li>
 </ul>
+
+<h3 id="emulation-and-virtualization">Emulation and Virtualization</h3>
+
+<ul>
+  <li><a href="https://github.com/jprx/darwin-vm"><code class="language-plaintext highlighter-rouge">jprx/darwin-vm</code></a> - iOS / macOS 26-27 kernels for iPhone 12-17 and M1-M5 in QEMU, with SPTM, TXM and MIE emulated (root shell only, MIT)</li>
+  <li><a href="https://github.com/ChefKissInc/Inferno"><code class="language-plaintext highlighter-rouge">ChefKissInc/Inferno</code></a> - iPhone 11 in QEMU, iOS 14 to SpringBoard with SEP and USB (AGPL-3.0, archived on GitHub, now on git.chefkiss.dev)</li>
+  <li><a href="https://github.com/Lakr233/vphone-cli"><code class="language-plaintext highlighter-rouge">Lakr233/vphone-cli</code></a> - Apple’s PCC research VM with a full iOS GUI, needs an Apple Silicon Mac with SIP / AMFI relaxed (MIT)</li>
+</ul>
+
+<h3 id="ai-assisted-reversing-mcp--llm">AI-Assisted Reversing (MCP / LLM)</h3>
+
+<p>Apple-aware static analysis:</p>
+
+<ul>
+  <li><a href="https://blacktop.github.io/ipsw/docs/guides/decompiler/">ipsw AI decompiler</a> - <code class="language-plaintext highlighter-rouge">--dec</code> on <code class="language-plaintext highlighter-rouge">ipsw macho disass</code> / <code class="language-plaintext highlighter-rouge">ipsw dsc disass</code> decompiles kernelcache and dyld_shared_cache code with an LLM</li>
+  <li><a href="https://github.com/blacktop/ipsw-skill"><code class="language-plaintext highlighter-rouge">blacktop/ipsw-skill</code></a> - agent skill for driving <code class="language-plaintext highlighter-rouge">ipsw</code> (symbolication, MIG / syscalls, sandbox profiles, entitlements, diffing)</li>
+  <li><a href="https://github.com/blacktop/ida-mcp-rs"><code class="language-plaintext highlighter-rouge">blacktop/ida-mcp-rs</code></a> - headless IDA MCP server with native dyld_shared_cache loading</li>
+  <li><a href="https://github.com/OwenPawl/cerberus-re-skill"><code class="language-plaintext highlighter-rouge">OwenPawl/cerberus-re-skill</code></a> - Mach-O, ObjC, Swift and XPC workbench skill over Ghidra, LLDB and Frida</li>
+  <li><a href="https://github.com/incogbyte/iOS-reverse-engineering-claude-skill"><code class="language-plaintext highlighter-rouge">incogbyte/iOS-reverse-engineering-claude-skill</code></a> - iOS app-layer analysis skill</li>
+</ul>
+
+<p>Disassembler MCP servers:</p>
+
+<ul>
+  <li>IDA: <a href="https://github.com/HexRaysSA/ida-mcp"><code class="language-plaintext highlighter-rouge">HexRaysSA/ida-mcp</code></a> (official), <a href="https://github.com/mrexodia/ida-pro-mcp"><code class="language-plaintext highlighter-rouge">mrexodia/ida-pro-mcp</code></a></li>
+  <li>Ghidra: <a href="https://github.com/bethington/ghidra-mcp"><code class="language-plaintext highlighter-rouge">bethington/ghidra-mcp</code></a>, <a href="https://github.com/LaurieWired/GhidraMCP"><code class="language-plaintext highlighter-rouge">LaurieWired/GhidraMCP</code></a>, <a href="https://github.com/clearbluejar/pyghidra-mcp"><code class="language-plaintext highlighter-rouge">clearbluejar/pyghidra-mcp</code></a></li>
+  <li>Binary Ninja: <a href="https://sidekick.binary.ninja/">Sidekick</a> (commercial), <a href="https://github.com/fosdickio/binary_ninja_mcp"><code class="language-plaintext highlighter-rouge">fosdickio/binary_ninja_mcp</code></a></li>
+</ul>
+
+<p>On-device dynamic analysis:</p>
+
+<ul>
+  <li><a href="https://github.com/Wtrwx/vesper"><code class="language-plaintext highlighter-rouge">Wtrwx/vesper</code></a> - MCP tools for jailbroken iPhones (Frida, LLDB, decryption, classdump, Theos)</li>
+  <li><a href="https://github.com/s4dp4nd4/frida-c2-mcp"><code class="language-plaintext highlighter-rouge">s4dp4nd4/frida-c2-mcp</code></a> - agentic Frida instrumentation for jailbroken iOS</li>
+</ul>
+
+<p>Curated lists: <a href="https://github.com/zhuyansen/awesome-ai-reverse-engineering"><code class="language-plaintext highlighter-rouge">awesome-ai-reverse-engineering</code></a>, <a href="https://github.com/muyang520/awesome-mobile-re-mcp-skills"><code class="language-plaintext highlighter-rouge">awesome-mobile-re-mcp-skills</code></a></p>
 
 <h2 id="guides-and-general">Guides and General</h2>
 
