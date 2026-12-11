@@ -14,6 +14,16 @@ Install our tap with `brew tap hack-different/homebrew-jailbreak`
 
 Information about the maintaining of that tap can be found at [homebrew-jailbreak](http://hackdiffe.rent/homebrew-jailbreak/)
 
+### Other Open Source from the Maintainer
+
+MIT-licensed libraries from [Love Wins Media](https://lwm-luminx.github.io/), unrelated to Apple internals but built and run on Macs:
+
+* [`lwm-luminx/velvet-align`](https://github.com/lwm-luminx/velvet-align) - syllable-level lyric forced alignment in Rust with ONNX Runtime, local to your Mac ([docs](https://lwm-luminx.github.io/velvet-align/))
+* [`lwm-luminx/garage-rag`](https://github.com/lwm-luminx/garage-rag) - local-first personal RAG and MCP server for macOS ([garagerag.app](https://garagerag.app/))
+* [`lwm-luminx/diverse_shuffle`](https://github.com/lwm-luminx/diverse_shuffle) - seeded, rule-based diverse shuffle in Rust with a pure-Ruby twin ([docs](https://lwm-luminx.github.io/diverse_shuffle/))
+* [`lwm-luminx/retcon`](https://github.com/lwm-luminx/retcon) - VCS-style field history, proposals and reverts for Active Record ([docs](https://lwm-luminx.github.io/retcon/))
+* [`lwm-luminx/graph_query`](https://github.com/lwm-luminx/graph_query) - graph traversals and Cypher queries for Active Record on PostgreSQL ([docs](https://lwm-luminx.github.io/graph_query/))
+
 ## Contributing and a warning
 
 [Linking your Discord and GitHub](https://hackdiffe.rent/LINKING)
