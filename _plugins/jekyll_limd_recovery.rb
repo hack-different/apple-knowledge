@@ -14,11 +14,10 @@ class JekyllLIMDRecoveryPlugin < Jekyll::Generator
   # future these should be wrapped in Jekyll::DataSet or some such to retain more information, also solving
   # the folder problem)
   class GeneratedPage < Jekyll::Page
-    # rubocop:disable Naming/MemoizedInstanceVariableName
+    # rubocop:disable-next Naming/MemoizedInstanceVariableName
     def read_yaml(*)
       @data ||= {}
     end
-    # rubocop:enable Naming/MemoizedInstanceVariableName
   end
 
   def generate(site)

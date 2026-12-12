@@ -202,3 +202,216 @@ resources:
 - url: https://developer.apple.com/library/content/documentation/Performance/Conceptual/ManagingMemory/Articles/AboutMemory.html
   type: article
   title: Apple - Virtual Memory System
+# --- Emulation and virtualization (surveyed Dec 2026) ---
+- url: https://github.com/jprx/darwin-vm
+  type: repo
+  name: jprx/darwin-vm
+  description: >-
+    Boots iOS / macOS 26 and 27 kernels for iPhone 12-17 and M1-M5 in QEMU
+    (qemu-sptm fork), emulating SPTM, TXM and MIE. Root shell only, no
+    display, GPU or WiFi. Hand-written, not AI-built.
+  open_source: true
+  license: MIT
+  categories:
+  - emulation
+  - xnu
+  - qemu
+- url: https://github.com/ChefKissInc/Inferno
+  type: repo
+  name: ChefKissInc/Inferno
+  description: >-
+    QEMU emulation of the iPhone 11 (t8030), formerly QEMUAppleSilicon. Boots
+    iOS 14 to SpringBoard with SEP and USB, but no SPTM / TXM. Archived on
+    GitHub in Nov 2026; development moved to git.chefkiss.dev.
+  open_source: true
+  license: AGPL-3.0
+  categories:
+  - emulation
+  - xnu
+  - qemu
+- url: https://github.com/Lakr233/vphone-cli
+  type: repo
+  name: Lakr233/vphone-cli
+  description: >-
+    Runs Apple's Private Cloud Compute research VM through
+    Virtualization.framework for a full iOS GUI. Needs an Apple Silicon Mac
+    with SIP / AMFI relaxed.
+  open_source: true
+  license: MIT
+  categories:
+  - emulation
+  - virtualization
+  - xnu
+# --- AI-assisted reversing: Apple-aware (surveyed Dec 2026) ---
+- url: https://blacktop.github.io/ipsw/docs/guides/decompiler/
+  type: tool
+  name: ipsw AI decompiler
+  description: >-
+    The --dec flag on `ipsw macho disass` and `ipsw dsc disass` turns
+    kernelcache kext and dyld_shared_cache disassembly into C, ObjC or Swift
+    using Anthropic, OpenAI, Gemini, OpenRouter or Ollama models.
+  open_source: true
+  license: MIT
+  categories:
+  - ai
+  - re
+  - static_analysis
+- url: https://github.com/blacktop/ipsw-skill
+  type: repo
+  name: blacktop/ipsw-skill
+  description: >-
+    Agent skill that teaches an AI to drive ipsw: firmware triage, kernelcache
+    symbolication, C++ classes, MIG / syscalls, sandbox profiles,
+    entitlements, release diffing and panic symbolication.
+  open_source: true
+  license: MIT
+  categories:
+  - ai
+  - agent_skill
+  - static_analysis
+- url: https://github.com/blacktop/ida-mcp-rs
+  type: repo
+  name: blacktop/ida-mcp-rs
+  description: >-
+    Headless Rust MCP server over idalib with native dyld_shared_cache module
+    loading (IDA 9.4+) and an experimental Apple Silicon debugger.
+  open_source: true
+  license: MIT
+  categories:
+  - ai
+  - mcp
+  - ida_plugin
+  - static_analysis
+- url: https://github.com/OwenPawl/cerberus-re-skill
+  type: repo
+  name: OwenPawl/cerberus-re-skill
+  description: >-
+    Apple-focused RE workbench skill: Mach-O, ObjC, Swift and XPC analysis
+    with Ghidra, LLDB and Frida on macOS. No dyld cache or kernelcache support.
+  open_source: true
+  license: Apache-2.0
+  categories:
+  - ai
+  - agent_skill
+  - re
+- url: https://github.com/incogbyte/iOS-reverse-engineering-claude-skill
+  type: repo
+  name: incogbyte/iOS-reverse-engineering-claude-skill
+  description: Claude Code skill for extracting and analyzing iOS apps (app layer, not kernel).
+  categories:
+  - ai
+  - agent_skill
+  - re
+# --- AI-assisted reversing: disassembler MCP servers (surveyed Dec 2026) ---
+- url: https://github.com/HexRaysSA/ida-mcp
+  type: repo
+  name: HexRaysSA/ida-mcp
+  description: >-
+    Official Hex-Rays MCP server for IDA 9.4+. Headless or GUI, stdio or
+    HTTP, several agents can share one database.
+  open_source: true
+  license: MIT
+  categories:
+  - ai
+  - mcp
+  - ida_plugin
+  - static_analysis
+- url: https://github.com/mrexodia/ida-pro-mcp
+  type: repo
+  name: mrexodia/ida-pro-mcp
+  description: >-
+    Widely used IDA 8.3+ MCP server (decompile, xrefs, rename, types,
+    debugger, headless idalib-mcp). Now recommends the official Hex-Rays server.
+  open_source: true
+  license: MIT
+  categories:
+  - ai
+  - mcp
+  - ida_plugin
+  - static_analysis
+- url: https://github.com/bethington/ghidra-mcp
+  type: repo
+  name: bethington/ghidra-mcp
+  description: >-
+    Ghidra 12.1 MCP server with 200+ tools, headless mode, P-code emulation,
+    TraceRmi debugger and cross-binary function hash matching.
+  open_source: true
+  license: Apache-2.0
+  categories:
+  - ai
+  - mcp
+  - ghidra_plugin
+  - static_analysis
+- url: https://github.com/LaurieWired/GhidraMCP
+  type: repo
+  name: LaurieWired/GhidraMCP
+  description: The original Ghidra MCP plugin, with a simpler tool set.
+  open_source: true
+  license: Apache-2.0
+  categories:
+  - ai
+  - mcp
+  - ghidra_plugin
+  - static_analysis
+- url: https://github.com/clearbluejar/pyghidra-mcp
+  type: repo
+  name: clearbluejar/pyghidra-mcp
+  description: >-
+    Headless Ghidra MCP server for project-wide analysis across many binaries,
+    useful for a dyld_shared_cache split into dylibs.
+  open_source: true
+  categories:
+  - ai
+  - mcp
+  - ghidra_plugin
+  - static_analysis
+- url: https://github.com/fosdickio/binary_ninja_mcp
+  type: repo
+  name: fosdickio/binary_ninja_mcp
+  description: Open source MCP server for Binary Ninja.
+  open_source: true
+  categories:
+  - ai
+  - mcp
+  - binja_plugin
+  - static_analysis
+- url: https://sidekick.binary.ninja/
+  type: tool
+  name: Binary Ninja Sidekick
+  description: >-
+    Vector 35's built-in AI agent for Binary Ninja (commercial), with
+    research, transform and debugger modes and local model support.
+  categories:
+  - ai
+  - binja_plugin
+  - static_analysis
+# --- AI-assisted on-device dynamic tooling (surveyed Dec 2026) ---
+- url: https://github.com/Wtrwx/vesper
+  type: repo
+  name: Wtrwx/vesper
+  description: >-
+    MCP tools for a jailbroken iPhone: UI trees, ObjC runtime, Frida, LLDB,
+    app decryption, classdump and Theos tweak builds.
+  open_source: true
+  license: MIT
+  categories:
+  - ai
+  - mcp
+  - dynamic_analysis
+  - jailbreak
+- url: https://github.com/s4dp4nd4/frida-c2-mcp
+  type: repo
+  name: s4dp4nd4/frida-c2-mcp
+  description: Agentic Frida instrumentation for jailbroken iOS (and rooted Android) over MCP.
+  categories:
+  - ai
+  - mcp
+  - dynamic_analysis
+  - frida
+# --- Curated lists ---
+- url: https://github.com/zhuyansen/awesome-ai-reverse-engineering
+  title: awesome-ai-reverse-engineering (graded list of AI reversing tools)
+  type: article
+- url: https://github.com/muyang520/awesome-mobile-re-mcp-skills
+  title: awesome-mobile-re-mcp-skills
+  type: article

@@ -14,6 +14,16 @@ Install our tap with `brew tap hack-different/homebrew-jailbreak`
 
 Information about the maintaining of that tap can be found at [homebrew-jailbreak](http://hackdiffe.rent/homebrew-jailbreak/)
 
+### Other Open Source from the Maintainer
+
+MIT-licensed libraries from [Love Wins Media](https://lwm-luminx.github.io/), unrelated to Apple internals but built and run on Macs:
+
+* [`lwm-luminx/velvet-align`](https://github.com/lwm-luminx/velvet-align) - syllable-level lyric forced alignment in Rust with ONNX Runtime, local to your Mac ([docs](https://lwm-luminx.github.io/velvet-align/))
+* [`lwm-luminx/garage-rag`](https://github.com/lwm-luminx/garage-rag) - local-first personal RAG and MCP server for macOS ([garagerag.app](https://garagerag.app/))
+* [`lwm-luminx/diverse_shuffle`](https://github.com/lwm-luminx/diverse_shuffle) - seeded, rule-based diverse shuffle in Rust with a pure-Ruby twin ([docs](https://lwm-luminx.github.io/diverse_shuffle/))
+* [`lwm-luminx/retcon`](https://github.com/lwm-luminx/retcon) - VCS-style field history, proposals and reverts for Active Record ([docs](https://lwm-luminx.github.io/retcon/))
+* [`lwm-luminx/graph_query`](https://github.com/lwm-luminx/graph_query) - graph traversals and Cypher queries for Active Record on PostgreSQL ([docs](https://lwm-luminx.github.io/graph_query/))
+
 ## Contributing and a warning
 
 [Linking your Discord and GitHub](https://hackdiffe.rent/LINKING)
@@ -88,6 +98,35 @@ See [docs/Binary_Tooling](docs/Binary_Tooling)
 * [jtool2](https://www.newosxbook.com/tools/jtool.html)
 * [frida](https://frida.re)
 * [iosy](https://opensyntaxx.com/) - A CLI that decompiles iOS apps (.ipa files) into readable Swift projects
+
+### Emulation and Virtualization
+
+* [`jprx/darwin-vm`](https://github.com/jprx/darwin-vm) - iOS / macOS 26-27 kernels for iPhone 12-17 and M1-M5 in QEMU, with SPTM, TXM and MIE emulated (root shell only, MIT)
+* [`ChefKissInc/Inferno`](https://github.com/ChefKissInc/Inferno) - iPhone 11 in QEMU, iOS 14 to SpringBoard with SEP and USB (AGPL-3.0, archived on GitHub, now on git.chefkiss.dev)
+* [`Lakr233/vphone-cli`](https://github.com/Lakr233/vphone-cli) - Apple's PCC research VM with a full iOS GUI, needs an Apple Silicon Mac with SIP / AMFI relaxed (MIT)
+
+### AI-Assisted Reversing (MCP / LLM)
+
+Apple-aware static analysis:
+
+* [ipsw AI decompiler](https://blacktop.github.io/ipsw/docs/guides/decompiler/) - `--dec` on `ipsw macho disass` / `ipsw dsc disass` decompiles kernelcache and dyld_shared_cache code with an LLM
+* [`blacktop/ipsw-skill`](https://github.com/blacktop/ipsw-skill) - agent skill for driving `ipsw` (symbolication, MIG / syscalls, sandbox profiles, entitlements, diffing)
+* [`blacktop/ida-mcp-rs`](https://github.com/blacktop/ida-mcp-rs) - headless IDA MCP server with native dyld_shared_cache loading
+* [`OwenPawl/cerberus-re-skill`](https://github.com/OwenPawl/cerberus-re-skill) - Mach-O, ObjC, Swift and XPC workbench skill over Ghidra, LLDB and Frida
+* [`incogbyte/iOS-reverse-engineering-claude-skill`](https://github.com/incogbyte/iOS-reverse-engineering-claude-skill) - iOS app-layer analysis skill
+
+Disassembler MCP servers:
+
+* IDA: [`HexRaysSA/ida-mcp`](https://github.com/HexRaysSA/ida-mcp) (official), [`mrexodia/ida-pro-mcp`](https://github.com/mrexodia/ida-pro-mcp)
+* Ghidra: [`bethington/ghidra-mcp`](https://github.com/bethington/ghidra-mcp), [`LaurieWired/GhidraMCP`](https://github.com/LaurieWired/GhidraMCP), [`clearbluejar/pyghidra-mcp`](https://github.com/clearbluejar/pyghidra-mcp)
+* Binary Ninja: [Sidekick](https://sidekick.binary.ninja/) (commercial), [`fosdickio/binary_ninja_mcp`](https://github.com/fosdickio/binary_ninja_mcp)
+
+On-device dynamic analysis:
+
+* [`Wtrwx/vesper`](https://github.com/Wtrwx/vesper) - MCP tools for jailbroken iPhones (Frida, LLDB, decryption, classdump, Theos)
+* [`s4dp4nd4/frida-c2-mcp`](https://github.com/s4dp4nd4/frida-c2-mcp) - agentic Frida instrumentation for jailbroken iOS
+
+Curated lists: [`awesome-ai-reverse-engineering`](https://github.com/zhuyansen/awesome-ai-reverse-engineering), [`awesome-mobile-re-mcp-skills`](https://github.com/muyang520/awesome-mobile-re-mcp-skills)
 
 ## Guides and General
 
