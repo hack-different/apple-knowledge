@@ -103,6 +103,7 @@ See [docs/Binary_Tooling](docs/Binary_Tooling)
 * [`jprx/darwin-vm`](https://github.com/jprx/darwin-vm) - iOS / macOS 26-27 kernels for iPhone 12-17 and M1-M5 in QEMU, with SPTM, TXM and MIE emulated (root shell only, MIT)
 * [`ChefKissInc/Inferno`](https://github.com/ChefKissInc/Inferno) - iPhone 11 in QEMU, iOS 14 to SpringBoard with SEP and USB (AGPL-3.0, archived on GitHub, now on git.chefkiss.dev)
 * [`Lakr233/vphone-cli`](https://github.com/Lakr233/vphone-cli) - Apple's PCC research VM with a full iOS GUI, needs an Apple Silicon Mac with SIP / AMFI relaxed (MIT)
+* [`wbw20000/gold-vm-manager`](https://github.com/wbw20000/gold-vm-manager) - macOS/Windows GUI manager that runs AI coding agents (Claude Code, OpenCode) inside isolated Apple Silicon VMs; free open-source base, $29 add-on exposes them as one-line-dispatch sub-agents
 
 ### AI-Assisted Reversing (MCP / LLM)
 
