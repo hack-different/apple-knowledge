@@ -1,0 +1,15 @@
+name: Article checks
+on:
+  pull_request:
+    paths: ['articles/**', '.github/workflows/articles.yml', '.github/check-articles.mjs']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - run: node .github/check-articles.mjs
