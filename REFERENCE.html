@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset='utf-8'>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="/assets/css/style.css?v=e045c7b4b711d611664d9b36402caa20776e2d1d">
+    <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
+
+<!-- Setup theme-color -->
+<!-- start theme color meta headers -->
+<meta name="theme-color" content="#151515">
+<meta name="msapplication-navbutton-color" content="#151515">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<!-- end theme color meta headers -->
+
+
+<!-- Setup Google Analytics -->
+
+
+
+<!-- You can set your favicon here -->
+<!-- link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" -->
+
+<!-- end custom head snippets -->
+
+
+<!-- Begin Jekyll SEO tag v2.9.1 -->
+<title>Apple reference | Hack Different - Apple Knowledge</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="Apple reference" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="Hack Different is a community of research around the Apple platform." />
+<meta name="twitter:description" property="og:description" content="Hack Different is a community of research around the Apple platform." />
+<link rel="canonical" href="https://docs.hackdiffe.rent/REFERENCE.html" />
+<meta property="og:url" content="https://docs.hackdiffe.rent/REFERENCE.html" />
+<meta property="og:site_name" content="Hack Different - Apple Knowledge" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Apple reference" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","description":"Hack Different is a community of research around the Apple platform.","headline":"Apple reference","url":"https://docs.hackdiffe.rent/REFERENCE.html"}</script>
+<!-- End Jekyll SEO tag -->
+
+  </head>
+
+  <body>
+
+    <header>
+      <div class="container">
+        <a id="a-title" href="/">
+          <h1>Hack Different - Apple Knowledge</h1>
+        </a>
+        <h2>Hack Different is a community of research around the Apple platform.</h2>
+
+        <section id="downloads">
+          
+          <a href="https://github.com/hack-different/apple-knowledge" class="btn btn-github"><span class="icon"></span>View on GitHub</a>
+        </section>
+      </div>
+    </header>
+
+    <div class="container">
+      <section id="main_content">
+        <h1 id="apple-reference">Apple reference</h1>
+
+<h3 id="entitlements"><a href="https://hackdiffe.rent/knowledge/atlas-entitlements">Entitlements</a></h3>
+
+<p>Look up a capability by its exact key. Check the recorded value types and any known holders before comparing it with an Android permission.</p>
+
+<p><a href="_data/entitlements.yaml">entitlements.yaml</a></p>
+
+<h3 id="ipsw-archive"><a href="https://hackdiffe.rent/knowledge/atlas-ipsw">IPSW archive</a></h3>
+
+<p>Search a restore filename by product identifier, OS version or build. A recorded URL or checksum does not establish current signing status.</p>
+
+<p><a href="_data/ipsw.yaml">ipsw.yaml</a></p>
+
+<h3 id="firmware-components"><a href="https://hackdiffe.rent/knowledge/atlas-firmware">Firmware components</a></h3>
+
+<p>Match a component abbreviation to its firmware type, then follow the format reference to interpret the container.</p>
+
+<p><a href="_data/firmware.yaml">firmware.yaml</a></p>
+
+<h3 id="iokit-class-hierarchy"><a href="https://hackdiffe.rent/knowledge/atlas-iokit">IOKit class hierarchy</a></h3>
+
+<p>Start at a class and follow its recorded ancestors. Reverse links show classes that list this ancestor, including indirect descendants.</p>
+
+<p><a href="_data/ioreg.yaml">ioreg.yaml</a></p>
+
+<h3 id="mobilegestalt-keys"><a href="https://hackdiffe.rent/knowledge/atlas-gestalt">MobileGestalt keys</a></h3>
+
+<p>Find a capability by its readable or obfuscated key and inspect the recorded value type.</p>
+
+<p><a href="_data/mobile_gestalt.yaml">mobile_gestalt.yaml</a></p>
+
+<h3 id="kernel-extensions"><a href="https://hackdiffe.rent/knowledge/atlas-kexts">Kernel extensions</a></h3>
+
+<p>Search bundle identifiers and UUIDs. A UUID identifies a recorded build of a component.</p>
+
+<p><a href="_data/kext.yaml">kext.yaml</a></p>
+
+<h3 id="boot-arguments"><a href="https://hackdiffe.rent/knowledge/atlas-boot">Boot arguments</a></h3>
+
+<p>Search the argument spelling, including any leading dash. Availability varies across kernel builds.</p>
+
+<p><a href="_data/boot_args.yaml">boot_args.yaml</a></p>
+
+<h3 id="nvram-variables"><a href="https://hackdiffe.rent/knowledge/atlas-nvram">NVRAM variables</a></h3>
+
+<p>Look up variable names and compare their recorded scopes. Keep the namespace with the variable when citing it.</p>
+
+<p><a href="_data/nvram.yaml">nvram.yaml</a></p>
+
+<h3 id="apple-services-and-protocols"><a href="https://hackdiffe.rent/knowledge/atlas-services">Apple services and protocols</a></h3>
+
+<p>Compare launchd service names with device services recorded by lockdownd. The source group identifies the naming context.</p>
+
+<p><a href="_data/services.yaml">services.yaml</a> · <a href="_data/lockdownd.yaml">lockdownd.yaml</a></p>
+
+<h3 id="mach-o-and-img4-formats"><a href="https://hackdiffe.rent/knowledge/atlas-formats">Mach-O and IMG4 formats</a></h3>
+
+<p>Look up a segment, file type or four-character tag. Interpret it within the named format and property group.</p>
+
+<p><a href="_data/mach_o.yaml">mach_o.yaml</a> · <a href="_data/img4.yaml">img4.yaml</a></p>
+
+<h3 id="processors-and-registers"><a href="https://hackdiffe.rent/knowledge/atlas-processors">Processors and registers</a></h3>
+
+<p>Search chip IDs, architecture names and register identifiers. Blank fields mean the reference has no recorded value.</p>
+
+<p><a href="_data/cores.yaml">cores.yaml</a> · <a href="_data/registers.yaml">registers.yaml</a></p>
+
+<h3 id="apple-glossary"><a href="https://hackdiffe.rent/knowledge/atlas-apple-terms">Apple glossary</a></h3>
+
+<p>Find a short form and follow references to related Apple terminology.</p>
+
+<p><a href="_data/terms.yaml">terms.yaml</a></p>
+
+<h3 id="apple-technical-library"><a href="https://hackdiffe.rent/knowledge/atlas-apple-library">Apple technical library</a></h3>
+
+<p>Browse original technical notes by topic. Open the source for diagrams, code, credit and revision history.</p>
+
+<p><a href="_docs/4CC.md">4CC.md</a> · <a href="_docs/ASi_Boot.md">ASi_Boot.md</a> · <a href="_docs/Baseband_Intel.md">Baseband_Intel.md</a> · <a href="_docs/Baseband_Qualcomm.md">Baseband_Qualcomm.md</a> · <a href="_docs/Binary_Tooling.md">Binary_Tooling.md</a> · <a href="_docs/Bypassing-AMFI.md">Bypassing-AMFI.md</a> · <a href="_docs/DFU_and_Update.md">DFU_and_Update.md</a> · <a href="_docs/Data_Formats.md">Data_Formats.md</a> · <a href="_docs/Devices.md">Devices.md</a> · <a href="_docs/Dumping-iBoot.md">Dumping-iBoot.md</a> · <a href="_docs/EALF.md">EALF.md</a> · <a href="_docs/EFI.md">EFI.md</a> · <a href="_docs/FDR.md">FDR.md</a> · <a href="_docs/Factory_Firmware_Payloads.md">Factory_Firmware_Payloads.md</a> · <a href="_docs/Firmwares-and-Keys.md">Firmwares-and-Keys.md</a> · <a href="_docs/GIFTS.md">GIFTS.md</a> · <a href="_docs/History-of-iOS-Mitigations.md">History-of-iOS-Mitigations.md</a> · <a href="_docs/Human_Compatible.md">Human_Compatible.md</a> · <a href="_docs/IOKit-RE.md">IOKit-RE.md</a> · <a href="_docs/Internet_Recovery.md">Internet_Recovery.md</a> · <a href="_docs/KDK.md">KDK.md</a> · <a href="_docs/Kernel-Patch-Protection-%28KPP%29.md">Kernel-Patch-Protection-(KPP).md</a> · <a href="_docs/Kernels.md">Kernels.md</a> · <a href="_docs/M1_Boot_Policy.md">M1_Boot_Policy.md</a> · <a href="_docs/M1_Security.md">M1_Security.md</a> · <a href="_docs/Mach-O.md">Mach-O.md</a> · <a href="_docs/MachO.md">MachO.md</a> · <a href="_docs/Mach_and_BSD.md">Mach_and_BSD.md</a> · <a href="_docs/Mobile_Assets.md">Mobile_Assets.md</a> · <a href="_docs/NVRAM.md">NVRAM.md</a> · <a href="_docs/PNG.md">PNG.md</a> · <a href="_docs/Prototypes.md">Prototypes.md</a> · <a href="_docs/RTKit.md">RTKit.md</a> · <a href="_docs/SEP.md">SEP.md</a> · <a href="_docs/SEP_memmap.md">SEP_memmap.md</a> · <a href="_docs/T2.md">T2.md</a> · <a href="_docs/UARP_and_FOTA.md">UARP_and_FOTA.md</a> · <a href="_docs/USB_Modes.md">USB_Modes.md</a> · <a href="_docs/WebKit-Exploitation.md">WebKit-Exploitation.md</a> · <a href="_docs/Yonkers_Savage_FW.md">Yonkers_Savage_FW.md</a> · <a href="_docs/ace.md">ace.md</a> · <a href="_docs/factory_data.md">factory_data.md</a> · <a href="_docs/iBoot-RE.md">iBoot-RE.md</a> · <a href="_docs/plug_n_pwn.md">plug_n_pwn.md</a> · <a href="_docs/rootkit_made_in_cupertino.md">rootkit_made_in_cupertino.md</a> · <a href="_docs/t2_reporting.md">t2_reporting.md</a> · <a href="_docs/vmapple.md">vmapple.md</a> · <a href="articles/apple-device-identifiers.md">apple-device-identifiers.md</a></p>
+
+<h2 id="updating-the-published-reference">Updating the published reference</h2>
+
+<p>Correct the original file by pull request. After review, update the source revision and date in <a href="/reference.json">reference.json</a> and promote the manifest revision in the website build. Keep page IDs stable for citations.</p>
+
+      </section>
+    </div>
+  </body>
+</html>
