@@ -1,0 +1,174 @@
+{
+  "name": "Apple",
+  "revision": "411bed0eb8c76a0c511f31ea04e0495a9703e460",
+  "updated": "2026-12-23",
+  "pages": [
+    {
+      "id": "entitlements",
+      "title": "Entitlements",
+      "description": "Look up a capability by its exact key. Check the recorded value types and any known holders before comparing it with an Android permission.",
+      "related": "permissions",
+      "sources": [
+        "_data/entitlements.yaml"
+      ]
+    },
+    {
+      "id": "ipsw",
+      "title": "IPSW archive",
+      "description": "Search a restore filename by product identifier, OS version or build. A recorded URL or checksum does not establish current signing status.",
+      "related": "firmware",
+      "sources": [
+        "_data/ipsw.yaml"
+      ]
+    },
+    {
+      "id": "firmware",
+      "title": "Firmware components",
+      "description": "Match a component abbreviation to its firmware type, then follow the format reference to interpret the container.",
+      "related": "formats",
+      "sources": [
+        "_data/firmware.yaml"
+      ]
+    },
+    {
+      "id": "iokit",
+      "title": "IOKit class hierarchy",
+      "description": "Start at a class and follow its recorded ancestors. Reverse links show classes that list this ancestor, including indirect descendants.",
+      "related": "kexts",
+      "sources": [
+        "_data/ioreg.yaml"
+      ]
+    },
+    {
+      "id": "gestalt",
+      "title": "MobileGestalt keys",
+      "description": "Find a capability by its readable or obfuscated key and inspect the recorded value type.",
+      "related": "properties",
+      "sources": [
+        "_data/mobile_gestalt.yaml"
+      ]
+    },
+    {
+      "id": "kexts",
+      "title": "Kernel extensions",
+      "description": "Search bundle identifiers and UUIDs. A UUID identifies a recorded build of a component.",
+      "related": "iokit",
+      "sources": [
+        "_data/kext.yaml"
+      ]
+    },
+    {
+      "id": "boot",
+      "title": "Boot arguments",
+      "description": "Search the argument spelling, including any leading dash. Availability varies across kernel builds.",
+      "related": "nvram",
+      "sources": [
+        "_data/boot_args.yaml"
+      ]
+    },
+    {
+      "id": "nvram",
+      "title": "NVRAM variables",
+      "description": "Look up variable names and compare their recorded scopes. Keep the namespace with the variable when citing it.",
+      "related": "boot",
+      "sources": [
+        "_data/nvram.yaml"
+      ]
+    },
+    {
+      "id": "services",
+      "title": "Apple services and protocols",
+      "description": "Compare launchd service names with device services recorded by lockdownd. The source group identifies the naming context.",
+      "related": "binder",
+      "sources": [
+        "_data/services.yaml",
+        "_data/lockdownd.yaml"
+      ]
+    },
+    {
+      "id": "formats",
+      "title": "Mach-O and IMG4 formats",
+      "description": "Look up a segment, file type or four-character tag. Interpret it within the named format and property group.",
+      "related": "firmware",
+      "sources": [
+        "_data/mach_o.yaml",
+        "_data/img4.yaml"
+      ]
+    },
+    {
+      "id": "processors",
+      "title": "Processors and registers",
+      "description": "Search chip IDs, architecture names and register identifiers. Blank fields mean the reference has no recorded value.",
+      "related": "iokit",
+      "sources": [
+        "_data/cores.yaml",
+        "_data/registers.yaml"
+      ]
+    },
+    {
+      "id": "apple-terms",
+      "title": "Apple glossary",
+      "description": "Find a short form and follow references to related Apple terminology.",
+      "related": "android-terms",
+      "sources": [
+        "_data/terms.yaml"
+      ]
+    },
+    {
+      "id": "apple-library",
+      "title": "Apple technical library",
+      "description": "Browse original technical notes by topic. Open the source for diagrams, code, credit and revision history.",
+      "related": "formats",
+      "sources": [
+        "_docs/4CC.md",
+        "_docs/ASi_Boot.md",
+        "_docs/Baseband_Intel.md",
+        "_docs/Baseband_Qualcomm.md",
+        "_docs/Binary_Tooling.md",
+        "_docs/Bypassing-AMFI.md",
+        "_docs/DFU_and_Update.md",
+        "_docs/Data_Formats.md",
+        "_docs/Devices.md",
+        "_docs/Dumping-iBoot.md",
+        "_docs/EALF.md",
+        "_docs/EFI.md",
+        "_docs/FDR.md",
+        "_docs/Factory_Firmware_Payloads.md",
+        "_docs/Firmwares-and-Keys.md",
+        "_docs/GIFTS.md",
+        "_docs/History-of-iOS-Mitigations.md",
+        "_docs/Human_Compatible.md",
+        "_docs/IOKit-RE.md",
+        "_docs/Internet_Recovery.md",
+        "_docs/KDK.md",
+        "_docs/Kernel-Patch-Protection-(KPP).md",
+        "_docs/Kernels.md",
+        "_docs/M1_Boot_Policy.md",
+        "_docs/M1_Security.md",
+        "_docs/Mach-O.md",
+        "_docs/MachO.md",
+        "_docs/Mach_and_BSD.md",
+        "_docs/Mobile_Assets.md",
+        "_docs/NVRAM.md",
+        "_docs/PNG.md",
+        "_docs/Prototypes.md",
+        "_docs/RTKit.md",
+        "_docs/SEP.md",
+        "_docs/SEP_memmap.md",
+        "_docs/T2.md",
+        "_docs/UARP_and_FOTA.md",
+        "_docs/USB_Modes.md",
+        "_docs/WebKit-Exploitation.md",
+        "_docs/Yonkers_Savage_FW.md",
+        "_docs/ace.md",
+        "_docs/factory_data.md",
+        "_docs/iBoot-RE.md",
+        "_docs/plug_n_pwn.md",
+        "_docs/rootkit_made_in_cupertino.md",
+        "_docs/t2_reporting.md",
+        "_docs/vmapple.md",
+        "articles/apple-device-identifiers.md"
+      ]
+    }
+  ]
+}
